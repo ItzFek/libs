@@ -21,24 +21,15 @@ li{margin:4px 0}
 <main>
 <h1>NEWS</h1>
 <section class="entry">
-<h2>Obfuscator hardening is live</h2>
-<p>The Novoline 7.0.1 build ships a hardened obfuscator: ZKM-style invokedynamic reference obfuscation with encrypted sharded dispatch, ZKM-style anti-debug key corruption, and VMProtect-style method virtualization for 2000 client methods.</p>
-<ul>
-<li>65k encrypted call/field targets across 217k callsites in 64 dispatcher shards</li>
-<li>Per-class anti-debug key corruption for reference tables, string decryption and the VM guard</li>
-<li>2000 methods virtualized into encrypted bytecode streams with randomized opcode handlers</li>
-<li>Existing flattening, numeric pools, string encryption, wrappers, decoys and integrity guard retained</li>
-<li>Release artifact: Novoline.jar 55,985,195 bytes; Novoline.zip 51,744,625 bytes</li>
-</ul>
-</section>
-
-<section class="entry">
 <h2>Novoline 7.0 is now live</h2>
-<p>Novoline 7.0 is now available. This update brings the 7.0 Old and Basic Fancy ClickGUI styles, global ClickGUI DPI / animation / Close Previous controls, TargetHUD shaders and gradients, a latency-independent InvManager delay, and the Hypixel NoSlow eating fix.</p>
+<p>Novoline 7.0 is now available. This update brings the 7.0 Old and Basic Fancy ClickGUI styles, the 112321 Compact ClickGUI, global ClickGUI DPI / animation / Close Previous controls, TargetHUD shaders and gradients, a hardened obfuscator, a latency-independent InvManager delay, and the Hypixel NoSlow eating fix.</p>
 <ul>
 <li>ClickGUI: Fancy Old (Alpha) and 7.0 Basic (Beta), plus DPI Scale, Animation and Close Previous</li>
+<li>ClickGUI: ported the 112321 Compact interface; fixed Fancy Alpha / Beta dragging at non-default DPI Scale</li>
 <li>Crystal ClickGUI: faster animated background</li>
-<li>TargetHUD: Blur / Glow shaders, glow controls, background alpha for Akrien and Novo Fancy, and gradient health bars</li>
+<li>TargetHUD: Blur / Glow shaders, glow controls, background alpha for Akrien and Novo Fancy, gradient health bars, and a green Novo Old health bar</li>
+<li>TargetHUD: Novo Old no longer shows or runs Particles</li>
+<li>Notifications: fixed the Basic background rectangle left after the animation and OnePlus text rendering</li>
 <li>InvManager: real millisecond delay, fixed item / material settings, no auto-disable</li>
 <li>ChestStealer: no longer auto-disables</li>
 <li>Disabler: NCP mode is now a single Old NCP implementation, with no sub-modes</li>
@@ -47,6 +38,11 @@ li{margin:4px 0}
 <li>NoSlow: fixed Hypixel food consumption</li>
 <li>Rotations / Ghost / Vanilla body, KillAura AutoBlock, Fly speed curves and Telly updates</li>
 <li>KeyBinds 7.0, ArmorHUD 7.0 and scoreboard branding updates</li>
+<li>Fixed StrafeFix / jump movement, Raven TargetHUD Legacy / Modern, KillAura sword slowdown with NoSlowDown off, Velocity Legit / Buffer timing, teammate checks and false AntiBot removals</li>
+<li>Obfuscator: ZKM-style invokedynamic dispatch with 65k encrypted call/field targets across 217k callsites in 64 shards</li>
+<li>Obfuscator: ZKM-style anti-debug key corruption for reference tables, string decryption and the VM guard</li>
+<li>Obfuscator: VMProtect-style virtualization for 2000 methods; flattening, numeric pools, string encryption, wrappers, decoys and integrity guard retained</li>
+<li>Release artifact: Novoline.jar 56,018,992 bytes; Novoline.zip 51,775,957 bytes</li>
 </ul>
 </section>
 
