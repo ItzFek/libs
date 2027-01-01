@@ -21,6 +21,17 @@ li{margin:4px 0}
 <main>
 <h1>UPDATE LOGS</h1>
 <section class="entry">
+<h2>Version 7.0.1 <span>2027-01-01</span></h2>
+<ul>
+<li>Obfuscator: added ZKM-style invokedynamic reference obfuscation for client method calls and static/instance field reads - 65k encrypted targets, 217k callsites, 64 sharded dispatcher classes with per-callsite salted tokens</li>
+<li>Obfuscator: added ZKM-style anti-debug key corruption for reference dispatch, string decryption and the VM guard (JDWP / Xdebug / javaagent / agentpath)</li>
+<li>Obfuscator: added VMProtect-style method virtualization - 2000 methods compiled to encrypted bytecode streams with randomized opcode tokens and a generated reflection-based interpreter</li>
+<li>Obfuscator: retained control-flow flattening, numeric pools, string encryption, wrapper indirection, decoys, native residues and integrity/tamper guard</li>
+<li>Obfuscator: fixed frame common-super resolution for flattened exception merges; full test-mode verification and 217k-callsite link check pass</li>
+</ul>
+</section>
+
+<section class="entry">
 <h2>Version 7.0 <span>2026-12-27</span></h2>
 <ul>
 <li>ClickGUI: Fancy now uses the 7.0 Old interface (Alpha) and 7.0 Basic interface (Beta)</li>
