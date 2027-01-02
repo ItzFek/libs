@@ -54,6 +54,7 @@ li{margin:4px 0}
 <li>Obfuscator: release builds now ship jar.code NV-7.0-20270102 - JarGuard strict anti-dump/attach mode and TamperGuard integrity enforcement are active; security guard marker strings stay plaintext so strict JarGuard detects attached agents; -JarCode dev keeps development builds permissive</li>
 <li>Obfuscator: VM split into 3 runtime shards (6000 methods), prioritizing hot client modules (KillAura etc.); security/startup classes stay outside the VM</li>
 <li>Obfuscator: removed the generic main-method keep rule so net/shadersmod/client/Iterator3d is renamed and debug-stripped; only Start stays kept</li>
+<li>TargetHUD: fixed GuiChat crash when the KillAura target was a non-player entity (EntityZombie cast to EntityPlayer); TargetHUD now skips non-player targets</li>
 <li>Client: session token is no longer written to logs (redacted)</li>
 </ul>
 </section>
