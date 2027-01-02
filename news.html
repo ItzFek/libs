@@ -24,6 +24,8 @@ li{margin:4px 0}
 <h2>Novoline 7.0 is now live</h2>
 <p>Novoline 7.0 is now available. This update brings the 7.0 Old and Basic Fancy ClickGUI styles, the original Compact ClickGUI, global ClickGUI DPI / animation / Close Previous controls, TargetHUD shaders and gradients, a hardened obfuscator, a latency-independent InvManager delay, and the Hypixel NoSlow eating fix.</p>
 <ul>
+<li>Scoreboard: fixed the unknown-team removal NullPointerException</li>
+<li>Velocity: Legit and Buffer are combat-only (KillAura target + attacking); Buffer holds transaction replies and flushes on combat end to reduce knockback Simulation / GroundSpoof</li>
 <li>Fly: removed the Prediction mode (old Prediction configs migrate to Hypixel)</li>
 <li>KillAura: added Disable while blocking; fixed Predict / Hypixel AutoBlock PacketOrderJ, Lag NoSlow and Fake PacketOrderI</li>
 <li>Scaffold / Sprint: strict ray-traced OpenAdjust placement and input-driven sprint / jump control</li>

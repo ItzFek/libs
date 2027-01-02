@@ -23,6 +23,8 @@ li{margin:4px 0}
 <section class="entry">
 <h2>Version 7.0 <span>2027-01-02</span></h2>
 <ul>
+<li>Scoreboard: fixed a NullPointerException when the server removes an unknown team</li>
+<li>Velocity: Legit and Buffer now only run while KillAura has a target and the player is attacking; Legit no longer jump-resets outside combat; Buffer delays the matching S32 transaction replies with S12 and flushes when combat ends, reducing knockback Simulation / GroundSpoof</li>
 <li>Fly: removed the Prediction mode; existing Prediction configs migrate to Hypixel and the retired prediction-height / prediction-lift / prediction-probe keys are removed</li>
 <li>KillAura: added Disable while blocking (Raven-style; manual blocking stops attacks unless AutoBlock owns the block)</li>
 <li>KillAura AutoBlock: fixed PacketOrderJ on Predict / Hypixel by keeping the block state across attack ticks and never starting use on an attack tick; fixed Fake PacketOrderI by deferring attacks on same-tick use/release packets; fixed Lag NoSlow by keeping the client slowdown while the server sees AutoBlock use</li>
