@@ -23,6 +23,7 @@ li{margin:4px 0}
 <section class="entry">
 <h2>Version 7.0 <span>2027-01-02</span></h2>
 <ul>
+<li>KillAura / BedBreaker: server yaw and pitch are now synchronized before movement, matching Scaffold's pre-movement silent rotation publication; the C03, attack yaw and Strafement Fix use the same published yaw, with no movement-fix effect when Strafement Fix is disabled</li>
 <li>Scaffold placement: target search and face selection now follow OpenAdjust PlacementFinder - every solid neighbour face is sampled on its collision box, candidates are ordered by current rotation, every choice is raycast-validated, and the selected hit angle / ray hit is used for placement</li>
 <li>Scaffold Telly: jumps at the edge when yaw alignment cannot finish in time, matching Adjust's edge exception while still waiting for server yaw alignment otherwise</li>
 <li>Fly: removed the retired Prediction and Damage modes, including the damage-only code and setting; old configs migrate both modes to Hypixel and strip the retired prediction / damage keys</li>
