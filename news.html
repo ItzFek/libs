@@ -30,6 +30,7 @@ li{margin:4px 0}
 <li>Performance: reduced GUI/HUD frame overhead with clipped rounded-rect shader draws, cached settings/visibility and faster render-state checks</li>
 <li>Scaffold: removed Max Angle; Telly turns more smoothly, jumps one tick later, waits one extra air tick and no longer holds the takeoff layer; added Legit with None / Telly / GodBridge, edge sneak-build and silent 45° GodBridge placements</li>
 <li>Alt Manager: Token login now reads the JWT profile locally (expiry checked) and applies the session immediately instead of waiting on the profile request; the token field clears after adding, stays on the Token tab and Ctrl+A clears it; re-adding the same account updates its stored token</li>
+<li>InfiniteAura: replaced with the OpenAdjust Housing TP Aura implementation (S08 packet hold + position spoof, Players / Hostile / Teammates / Invisibles, 6-20 range, Disable While Moving, Fake Block and target line)</li>
 <li>TargetHUD: Blur / Glow shaders, glow controls, background alpha for Akrien and Novo Fancy, gradient health bars, and a green Novo Old health bar</li>
 <li>TargetHUD: Novo Legacy Type B health bar border now wraps outside the bar without changing its length or thickness</li>
 <li>TargetHUD: Novo Old no longer shows or runs Particles</li>
@@ -54,7 +55,7 @@ li{margin:4px 0}
 <li>Iterator3d main-class leak fixed: only Start stays kept</li>
 <li>TargetHUD: fixed GuiChat crash when the KillAura target was a non-player entity (zombie cast to EntityPlayer)</li>
 <li>Session token is no longer printed in logs</li>
-<li>Release artifact: Novoline.jar 55,811,172 bytes; Novoline.zip 51,576,422 bytes</li>
+<li>Release artifact: Novoline.jar 55,818,177 bytes; Novoline.zip 51,585,295 bytes</li>
 </ul>
 </section>
 
