@@ -23,6 +23,8 @@ li{margin:4px 0}
 <section class="entry">
 <h2>Version 7.0 <span>2027-01-02</span></h2>
 <ul>
+<li>Scaffold placement: target search and face selection now follow OpenAdjust PlacementFinder - every solid neighbour face is sampled on its collision box, candidates are ordered by current rotation, every choice is raycast-validated, and the selected hit angle / ray hit is used for placement</li>
+<li>Scaffold Telly: jumps at the edge when yaw alignment cannot finish in time, matching Adjust's edge exception while still waiting for server yaw alignment otherwise</li>
 <li>Fly: removed the retired Prediction and Damage modes, including the damage-only code and setting; old configs migrate both modes to Hypixel and strip the retired prediction / damage keys</li>
 <li>Knockback: incoming S12/S27 are no longer delayed, and held transaction replies are flushed before actions and before C03 during knockback; Disabler ping/timer spoof no longer queues the S12 transaction window</li>
 <li>Packet order: C0B sprint / sneak state is sent before C0A/C02 and PRE modules, and PacketGate drains queued transaction replies before action and movement packets - fixes Post entity-action / animation and transaction-order Simulation</li>
