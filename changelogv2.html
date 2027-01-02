@@ -23,6 +23,11 @@ li{margin:4px 0}
 <section class="entry">
 <h2>Version 7.0 <span>2027-01-02</span></h2>
 <ul>
+<li>Disabler: Movement Check self-damage now sends 15 movement packets per cycle instead of 99, keeping the 1 HP fall damage while avoiding the server packet-violation kick</li>
+<li>Velocity: audited S12PacketEntityVelocity handling, Entity#setVelocity and the normal C03 motion path against the legit mcp-skuJ API; the base velocity path matches vanilla, and no illegal S12 modification was found outside the intentional Velocity module</li>
+<li>PacketGate: C0B entity-state packets are no longer deferred by the action cap; sprint/sneak state now stays before C03, and the action budget was raised to 8 to prevent sprint/use prediction desync</li>
+<li>Combat: manual sword attack clicks are ignored while the use key is held, preventing same-tick attack+block C02/C08 sequences from triggering Grim NoSlow / Simulation</li>
+<li>Scaffold: Telly rotation now follows OpenAdjust GROUND / FORWARD / BACK / RETURN stages with Forward {0.4, 0.6}, Back {0.17, 0.66, 0.17} weights, waits for the server yaw before jumping and forces raycast placement at the final hit angle</li>
 <li>Scoreboard: fixed a NullPointerException when the server removes an unknown team</li>
 <li>Velocity: Legit and Buffer now only run while KillAura has a target and the player is attacking; Legit no longer jump-resets outside combat; Buffer delays the matching S32 transaction replies with S12 and flushes when combat ends, reducing knockback Simulation / GroundSpoof</li>
 <li>Fly: removed the Prediction mode; existing Prediction configs migrate to Hypixel and the retired prediction-height / prediction-lift / prediction-probe keys are removed</li>

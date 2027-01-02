@@ -24,6 +24,11 @@ li{margin:4px 0}
 <h2>Novoline 7.0 is now live</h2>
 <p>Novoline 7.0 is now available. This update brings the 7.0 Old and Basic Fancy ClickGUI styles, the original Compact ClickGUI, global ClickGUI DPI / animation / Close Previous controls, TargetHUD shaders and gradients, a hardened obfuscator, a latency-independent InvManager delay, and the Hypixel NoSlow eating fix.</p>
 <ul>
+<li>Disabler: Movement Check self-damage reduced from 99 to 15 movement packets per cycle while keeping the 1 HP fall damage, preventing packet-violation kicks</li>
+<li>PacketGate: C0B sprint/sneak state packets now always stay before C03 and are exempt from the action cap (raised to 8), fixing sprint/use prediction desync</li>
+<li>Combat: manual sword attack is ignored while holding block, removing same-tick attack+block NoSlow / Simulation flags</li>
+<li>Scaffold: Telly uses OpenAdjust GROUND / FORWARD / BACK / RETURN rotation stages, Forward {0.4, 0.6} and Back {0.17, 0.66, 0.17} weights, server-yaw-aligned jumps, forced raycast placement and final hit angle</li>
+<li>Velocity: S12 / Entity#setVelocity path audited against the legit mcp-skuJ API; base velocity matches vanilla</li>
 <li>Scoreboard: fixed the unknown-team removal NullPointerException</li>
 <li>Velocity: Legit and Buffer are combat-only (KillAura target + attacking); Buffer holds transaction replies and flushes on combat end to reduce knockback Simulation / GroundSpoof</li>
 <li>Fly: removed the Prediction mode (old Prediction configs migrate to Hypixel)</li>
