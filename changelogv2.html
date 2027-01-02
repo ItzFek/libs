@@ -49,6 +49,7 @@ li{margin:4px 0}
 <li>Obfuscator: retained control-flow flattening, numeric pools, string encryption, wrapper indirection, decoys, native residues and integrity/tamper guard</li>
 <li>Obfuscator: fixed frame common-super resolution for flattened exception merges; full test-mode verification and 217k-callsite link check pass</li>
 <li>Obfuscator: fixed VM primitive argument and field handling (boolean / byte / char / short), fixing the startup crash in Potion / SharedMonsterAttributes initialization</li>
+<li>Obfuscator: VM reflection now converts int-boxed boolean / byte / char / short arguments to the target primitive wrapper, fixing GameSettings / SimpleFontRenderer argument type mismatch</li>
 <li>Client: session token is no longer written to logs (redacted)</li>
 </ul>
 </section>
