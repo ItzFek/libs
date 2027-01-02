@@ -50,7 +50,10 @@ li{margin:4px 0}
 <li>Obfuscator: fixed frame common-super resolution for flattened exception merges; full test-mode verification and 217k-callsite link check pass</li>
 <li>Obfuscator: fixed VM primitive argument and field handling (boolean / byte / char / short), fixing the startup crash in Potion / SharedMonsterAttributes initialization</li>
 <li>Obfuscator: VM reflection now converts int-boxed boolean / byte / char / short arguments to the target primitive wrapper, fixing GameSettings / SimpleFontRenderer argument type mismatch</li>
-<li>Obfuscator: capped invokedynamic rewriting at 24 callsites per method (1940 heavy methods left direct) to avoid a JDK 8 C2 compiler crash in the FontRenderer color parser; 91k indy callsites and 2000 VM methods remain</li>
+<li>Obfuscator: capped invokedynamic rewriting at 24 callsites per method (1711 heavy methods left direct) to avoid a JDK 8 C2 compiler crash in the FontRenderer color parser; current build has 84k indy callsites, 6000 VM methods in 3 runtime shards and 742 flattened methods</li>
+<li>Obfuscator: release builds now ship jar.code NV-7.0-20270102 - JarGuard strict anti-dump/attach mode and TamperGuard integrity enforcement are active; -JarCode dev keeps development builds permissive</li>
+<li>Obfuscator: VM split into 3 runtime shards (6000 methods), prioritizing hot client modules (KillAura etc.); security/startup classes stay outside the VM</li>
+<li>Obfuscator: removed the generic main-method keep rule so net/shadersmod/client/Iterator3d is renamed and debug-stripped; only Start stays kept</li>
 <li>Client: session token is no longer written to logs (redacted)</li>
 </ul>
 </section>
