@@ -23,6 +23,9 @@ li{margin:4px 0}
 <section class="entry">
 <h2>Version 7.0 <span>2027-01-02</span></h2>
 <ul>
+<li>Fly: removed the retired Prediction and Damage modes, including the damage-only code and setting; old configs migrate both modes to Hypixel and strip the retired prediction / damage keys</li>
+<li>Knockback: incoming S12/S27 are no longer delayed, and held transaction replies are flushed before actions and before C03 during knockback; Disabler ping/timer spoof no longer queues the S12 transaction window</li>
+<li>Packet order: C0B sprint / sneak state is sent before C0A/C02 and PRE modules, and PacketGate drains queued transaction replies before action and movement packets - fixes Post entity-action / animation and transaction-order Simulation</li>
 <li>Disabler: Movement Check self-damage now sends 15 movement packets per cycle instead of 99, keeping the 1 HP fall damage while avoiding the server packet-violation kick</li>
 <li>Velocity: audited S12PacketEntityVelocity handling, Entity#setVelocity and the normal C03 motion path against the legit mcp-skuJ API; the base velocity path matches vanilla, and no illegal S12 modification was found outside the intentional Velocity module</li>
 <li>PacketGate: C0B entity-state packets are no longer deferred by the action cap; sprint/sneak state now stays before C03, and the action budget was raised to 8 to prevent sprint/use prediction desync</li>

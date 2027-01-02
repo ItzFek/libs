@@ -24,6 +24,9 @@ li{margin:4px 0}
 <h2>Novoline 7.0 is now live</h2>
 <p>Novoline 7.0 is now available. This update brings the 7.0 Old and Basic Fancy ClickGUI styles, the original Compact ClickGUI, global ClickGUI DPI / animation / Close Previous controls, TargetHUD shaders and gradients, a hardened obfuscator, a latency-independent InvManager delay, and the Hypixel NoSlow eating fix.</p>
 <ul>
+<li>Fly: removed the retired Prediction and Damage modes and the remaining Damage-only code/setting; old configs migrate to Hypixel and strip retired keys</li>
+<li>Knockback: held transaction replies now flush before actions and C03, and outgoing S12/S27 are never reordered; prevents transaction-order Simulation and ground spoof after knockback regardless of Velocity</li>
+<li>Packet order: C0B state packets are emitted before C0A/C02 and PRE motion modules; PacketGate drains replies before actions/movements, fixing Post entity-action and animation flags</li>
 <li>Disabler: Movement Check self-damage reduced from 99 to 15 movement packets per cycle while keeping the 1 HP fall damage, preventing packet-violation kicks</li>
 <li>PacketGate: C0B sprint/sneak state packets now always stay before C03 and are exempt from the action cap (raised to 8), fixing sprint/use prediction desync</li>
 <li>Combat: manual sword attack is ignored while holding block, removing same-tick attack+block NoSlow / Simulation flags</li>
